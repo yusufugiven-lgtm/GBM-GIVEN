@@ -1,0 +1,467 @@
+
+<!DOCTYPE html>
+<html lang="sw">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Create Account | GIVEN THE KING</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Montserrat,Arial,sans-serif;
+    background:linear-gradient(120deg,#21164d,#101a3a,#173c69);
+    color:white;
+    min-height:100vh;
+}
+
+/* NAVBAR */
+header{
+    background:#101a3a;
+    border-bottom:3px solid #38bdf8;
+    padding:20px 4%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    flex-wrap:wrap;
+    gap:15px;
+}
+
+.logo{
+    display:flex;
+    align-items:center;
+    gap:12px;
+}
+
+.crown{
+    font-size:42px;
+    color:#facc15;
+}
+
+.logo h2{
+    font-size:21px;
+    letter-spacing:3px;
+}
+
+.logo small{
+    color:#38bdf8;
+    letter-spacing:4px;
+}
+
+nav{
+    display:flex;
+    gap:20px;
+    flex-wrap:wrap;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    font-size:12px;
+    font-weight:800;
+}
+
+nav a:hover{
+    color:#38bdf8;
+}
+
+.nav-buttons a{
+    text-decoration:none;
+    padding:12px 17px;
+    border:1px solid #facc15;
+    border-radius:10px;
+    color:#facc15;
+    font-size:11px;
+    font-weight:bold;
+}
+
+.nav-buttons .create{
+    background:#facc15;
+    color:#101a3a;
+}
+
+/* SIGNUP */
+.container{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:55px 15px;
+}
+
+.signup-box{
+    width:100%;
+    max-width:520px;
+    padding:38px;
+    background:#101a3aeF;
+    border:1px solid #38bdf8;
+    border-radius:20px;
+    box-shadow:0 15px 45px #0008;
+}
+
+.heading{
+    text-align:center;
+    color:#facc15;
+    font-size:12px;
+    letter-spacing:4px;
+    font-weight:bold;
+}
+
+h1{
+    text-align:center;
+    font-family:'Playfair Display',serif;
+    font-size:38px;
+    margin:12px 0;
+}
+
+h1 span{
+    color:#facc15;
+}
+
+.description{
+    text-align:center;
+    color:#c7cce0;
+    font-size:13px;
+    margin-bottom:25px;
+    line-height:1.7;
+}
+
+.form-group{
+    margin-bottom:17px;
+}
+
+label{
+    display:block;
+    margin-bottom:8px;
+    font-size:12px;
+    font-weight:bold;
+}
+
+input{
+    width:100%;
+    padding:14px;
+    border-radius:9px;
+    border:1px solid #53658e;
+    background:#17264b;
+    color:white;
+    outline:none;
+    font-size:14px;
+}
+
+input:focus{
+    border-color:#38bdf8;
+    box-shadow:0 0 8px #38bdf866;
+}
+
+input::placeholder{
+    color:#9ba6c0;
+}
+
+.row{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:15px;
+}
+
+.password-box{
+    position:relative;
+}
+
+.password-box button{
+    position:absolute;
+    right:12px;
+    top:13px;
+    background:none;
+    border:none;
+    color:#38bdf8;
+    cursor:pointer;
+    font-weight:bold;
+}
+
+.terms{
+    display:flex;
+    align-items:flex-start;
+    gap:9px;
+    margin:20px 0;
+    font-size:11px;
+    color:#c7cce0;
+}
+
+.terms input{
+    width:auto;
+    margin-top:2px;
+    accent-color:#facc15;
+}
+
+.terms a{
+    color:#facc15;
+}
+
+.submit-btn{
+    width:100%;
+    padding:16px;
+    border:none;
+    border-radius:10px;
+    background:#facc15;
+    color:#101a3a;
+    font-size:14px;
+    font-weight:900;
+    cursor:pointer;
+}
+
+.submit-btn:hover{
+    background:#ffe45c;
+    transform:translateY(-2px);
+}
+
+.login{
+    text-align:center;
+    margin-top:22px;
+    color:#c7cce0;
+    font-size:12px;
+}
+
+.login a{
+    color:#facc15;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+#message{
+    margin-top:15px;
+    text-align:center;
+    font-size:12px;
+    line-height:1.6;
+}
+
+footer{
+    text-align:center;
+    padding:20px;
+    background:#080f25;
+    color:#aaa;
+    font-size:11px;
+}
+
+@media(max-width:750px){
+    header{
+        justify-content:center;
+    }
+
+    nav{
+        justify-content:center;
+    }
+
+    .signup-box{
+        padding:25px 18px;
+    }
+}
+
+@media(max-width:450px){
+    .row{
+        grid-template-columns:1fr;
+        gap:0;
+    }
+
+    h1{
+        font-size:30px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+
+    <div class="logo">
+        <span class="crown">♛</span>
+        <div>
+            <h2>GIVEN THE KING</h2>
+            <small>PERSONAL CREATIVE</small>
+        </div>
+    </div>
+
+    <nav>
+        <a href="index.html">HOME</a>
+        <a href="about.html">ABOUT</a>
+        <a href="services.html">SERVICES</a>
+        <a href="portfolio.html">PORTFOLIO</a>
+        <a href="videos.html">VIDEOS</a>
+        <a href="contact.html">CONTACT</a>
+        <a href="advertise.html">ADVERTISEMENT</a>
+    </nav>
+
+    <div class="nav-buttons">
+        <a href="login.html">LOGIN</a>
+        <a href="create-account.html" class="create">
+            CREATE ACCOUNT
+        </a>
+    </div>
+
+</header>
+
+<div class="container">
+
+<div class="signup-box">
+
+    <p class="heading">JOIN OUR CREATIVE COMMUNITY</p>
+
+    <h1>Create <span>Account</span></h1>
+
+    <p class="description">
+        Karibu GIVEN THE KING.
+        Fungua akaunti yako ili uweze kutumia huduma zetu.
+    </p>
+
+    <form id="signupForm">
+
+        <div class="row">
+
+            <div class="form-group">
+                <label>FIRST NAME</label>
+                <input type="text"
+                placeholder="First name" required>
+            </div>
+
+            <div class="form-group">
+                <label>LAST NAME</label>
+                <input type="text"
+                placeholder="Last name" required>
+            </div>
+
+        </div>
+
+        <div class="form-group">
+            <label>EMAIL ADDRESS</label>
+            <input type="email"
+            placeholder="example@gmail.com" required>
+        </div>
+
+        <div class="form-group">
+            <label>PHONE NUMBER</label>
+            <input type="tel"
+            placeholder="07XXXXXXXX" required>
+        </div>
+
+        <div class="form-group">
+            <label>PASSWORD</label>
+
+            <div class="password-box">
+                <input type="password"
+                id="password"
+                placeholder="Enter password"
+                minlength="8" required>
+
+                <button type="button"
+                onclick="togglePassword('password',this)">
+                SHOW
+                </button>
+            </div>
+        </div>
+
+        <div class="form-group">
+            <label>CONFIRM PASSWORD</label>
+
+            <div class="password-box">
+                <input type="password"
+                id="confirmPassword"
+                placeholder="Confirm password"
+                minlength="8" required>
+
+                <button type="button"
+                onclick="togglePassword('confirmPassword',this)">
+                SHOW
+                </button>
+            </div>
+        </div>
+
+        <div class="terms">
+            <input type="checkbox" required>
+            <span>
+                I agree to the
+                <a href="terms.html">Terms & Conditions</a>
+                of GIVEN THE KING.
+            </span>
+        </div>
+
+        <button type="submit" class="submit-btn">
+            CREATE MY ACCOUNT
+        </button>
+
+        <p id="message"></p>
+
+    </form>
+
+    <p class="login">
+        Already have an account?
+        <a href="login.html">LOGIN HERE</a>
+    </p>
+
+</div>
+</div>
+
+<footer>
+    © <span id="year"></span>
+    GIVEN THE KING — PERSONAL CREATIVE.
+    All Rights Reserved.
+</footer>
+
+<script>
+
+document.getElementById("year").textContent =
+new Date().getFullYear();
+
+function togglePassword(id,button){
+
+    let field = document.getElementById(id);
+
+    if(field.type === "password"){
+        field.type = "text";
+        button.textContent = "HIDE";
+    }else{
+        field.type = "password";
+        button.textContent = "SHOW";
+    }
+}
+
+document.getElementById("signupForm")
+.addEventListener("submit",function(e){
+
+    e.preventDefault();
+
+    let password =
+    document.getElementById("password").value;
+
+    let confirmPassword =
+    document.getElementById("confirmPassword").value;
+
+    let message =
+    document.getElementById("message");
+
+    if(password !== confirmPassword){
+
+        message.style.color = "#ff7777";
+
+        message.textContent =
+        "ERROR: Password hazifanani!";
+
+        return;
+    }
+
+    message.style.color = "#4ade80";
+
+    message.textContent =
+    "Form imejazwa vizuri. Unganisha Firebase Authentication ili kuhifadhi akaunti.";
+
+});
+
+</script>
+
+</body>
+</html>
